@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary-fixed-dim": "#c2c7c9",
+                    "on-surface-variant": "#46464d",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary-fixed-variant": "#424849",
+                    "tertiary": "#151a1c",
+                    "on-secondary-fixed": "#101c2c",
+                    "on-error": "#ffffff",
+                    "on-background": "#191c1d",
+                    "secondary": "#535f72",
+                    "on-primary": "#ffffff",
+                    "outline": "#77767d",
+                    "inverse-primary": "#c4c4df",
+                    "on-primary-fixed": "#181a2e",
+                    "outline-variant": "#c7c5cd",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#edeeef",
+                    "on-tertiary-fixed": "#171c1e",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#d7e3fa",
+                    "on-primary-container": "#9394ae",
+                    "surface": "#f8f9fa",
+                    "tertiary-container": "#2a2f31",
+                    "primary": "#16182c",
+                    "on-surface": "#191c1d",
+                    "surface-container-high": "#e7e8e9",
+                    "secondary-container": "#d7e3fa",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e1e3e4",
+                    "surface-tint": "#5b5d74",
+                    "background": "#f8f9fa",
+                    "primary-container": "#2b2d42",
+                    "surface-bright": "#f8f9fa",
+                    "primary-fixed": "#e0e0fc",
+                    "on-secondary-container": "#596578",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#dee3e5",
+                    "secondary-fixed-dim": "#bbc7dd",
+                    "on-tertiary-container": "#919799",
+                    "surface-container-low": "#f3f4f5",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-dim": "#d9dadb",
+                    "on-secondary-fixed-variant": "#3c475a",
+                    "primary-fixed-dim": "#c4c4df",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed-variant": "#43455b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-md": "16px",
+                    "container-max": "1280px",
+                    "gutter": "32px",
+                    "stack-sm": "8px",
+                    "margin-desktop": "80px",
+                    "stack-lg": "48px",
+                    "margin-mobile": "20px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "display-lg-mobile": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "caption": ["Inter"],
+                    "label-caps": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "caption": ["14px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 bg-surface/80 backdrop-blur-md border-b border-outline-variant">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant">
+<img alt="Juan Pérez" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD19pcsb-ZaxlTcGngBDSyVvWb5XzAY6fBj8MnQVWOawnWToRxIHXLWGQKeS-PY59cR9_UKHZ5S-Ns0qSsss4k2xVevQXshiE3i1kucTWFvqIBRhxXCBr8EN7nXx1PkiRNYe0c_xtsYr_ezSOvWxa0bU9OOyuhAR0vBdpnOJ35Ma3Er396eYTUlRysXR76DkKdnFTc86CeczCzWEwApEdW4ZHOCGudmRW1UjSi0zfeQXjkh6feIXX05He-JP0g2sNmJlKUj1kRE6LY0"/>
+</div>
+<div class="font-headline-sm text-headline-sm font-bold text-primary">Juan Pérez</div>
+</div>
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200 uppercase" href="#">Proyectos</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1 uppercase" href="#">Sobre mí</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200 uppercase" href="#">Contacto</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-caps text-label-caps uppercase hover:opacity-80 transition-opacity">
+            Ver proyectos
+        </button>
+</nav>
+<main class="pt-32 pb-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<!-- Left: Profile Image -->
+<div class="md:col-span-5 flex justify-center md:justify-start">
+<div class="relative group">
+<div class="w-64 h-64 md:w-[450px] md:h-[450px] rounded-full overflow-hidden border border-outline-variant bg-surface-container transition-transform duration-500 group-hover:scale-[1.01]">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A professional close-up studio portrait of a graphic designer in a minimalist white setting. The lighting is soft and directional, highlighting clean facial features and a thoughtful expression. The background is a pure, clean light-grey that complements the high-end editorial aesthetic of the portfolio. The overall mood is sophisticated, mature, and professional, echoing a quiet confidence through minimalist composition and neutral tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvfwaNWu5BZEkNkOwpV7coQ7RuC7V2dDMbPby9g9yQM6pcyaHKR_RerUyBCERCvg_RQk-G5wWPsQGYB2V78zwj-8Jztnu5jCZxdRKWSbSvgEmAEPS83lqV6MNnktMMKx4rY7uI1vGoABf2gxbjg8ICIaMz9wzHVNWcjPw6gIKROj5S4Q8TR3dGnpbajf_g_uoaRegNj06zOHGQ5zh7h0Tb6qIFu6l2lrzq2fCjclGGHXW1diZSJY0Otq1XGDD5iSKHSjgwfvC7IQHo"/>
+</div>
+<!-- Subtle decorative element -->
+<div class="absolute -z-10 -bottom-4 -right-4 w-full h-full border border-primary/10 rounded-full"></div>
+</div>
+</div>
+<!-- Right: Bio Content -->
+<div class="md:col-span-7 flex flex-col items-start">
+<span class="font-label-caps text-label-caps text-on-secondary-container tracking-[0.2em] mb-stack-sm uppercase">Perfil Profesional</span>
+<h1 class="font-headline-md text-headline-md md:font-display-lg md:text-display-lg text-primary mb-stack-md">Sobre mí</h1>
+<div class="space-y-stack-md max-w-2xl">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            Diseñador apasionado por las marcas que comunican con claridad y propósito. Con más de 8 años de experiencia transformando conceptos complejos en identidades visuales memorables, mi enfoque se basa en la simplicidad estratégica y la precisión tipográfica.
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-80 leading-relaxed">
+                            He colaborado con agencias internacionales y startups de alto impacto, siempre con el objetivo de elevar la percepción de marca a través de una estética depurada y funcional. Creo firmemente que el buen diseño no es el que más grita, sino el que mejor se entiende.
+                        </p>
+</div>
+<!-- Skills / Chips -->
+<div class="flex flex-wrap gap-2 mt-stack-lg mb-stack-lg">
+<span class="px-3 py-1 bg-surface-container text-on-secondary-container font-label-caps text-[10px] rounded uppercase">Branding</span>
+<span class="px-3 py-1 bg-surface-container text-on-secondary-container font-label-caps text-[10px] rounded uppercase">Editorial</span>
+<span class="px-3 py-1 bg-surface-container text-on-secondary-container font-label-caps text-[10px] rounded uppercase">Art Direction</span>
+<span class="px-3 py-1 bg-surface-container text-on-secondary-container font-label-caps text-[10px] rounded uppercase">UX/UI</span>
+</div>
+<button class="bg-primary-container text-on-primary flex items-center gap-2 px-8 py-4 rounded-lg font-label-caps text-label-caps uppercase hover:bg-primary transition-all duration-300 group">
+                        Contáctame
+                        <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full px-margin-mobile md:px-margin-desktop py-stack-lg border-t border-outline-variant bg-surface flex flex-col md:flex-row justify-between items-center gap-stack-md">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">Juan Pérez</div>
+<p class="font-body-md text-body-md text-on-secondary-container text-center md:text-left">
+            © 2026 Juan Pérez – Diseñador Gráfico. Todos los derechos reservados.
+        </p>
+<div class="flex items-center gap-stack-lg">
+<a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors uppercase" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors uppercase" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors uppercase" href="#">Behance</a>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for the profile image follow effect
+        const profileImg = document.querySelector('img[data-alt]');
+        if (profileImg) {
+            profileImg.addEventListener('mousemove', (e) => {
+                const { left, top, width, height } = profileImg.getBoundingClientRect();
+                const x = (e.clientX - left) / width - 0.5;
+                const y = (e.clientY - top) / height - 0.5;
+                profileImg.style.transform = `scale(1.1) translate(${x * 20}px, ${y * 20}px)`;
+            });
+            profileImg.addEventListener('mouseleave', () => {
+                profileImg.style.transform = 'scale(1) translate(0, 0)';
+            });
+        }
+    </script>
+</body></html>
