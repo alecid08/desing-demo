@@ -1,11 +1,314 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Juan Pérez — Diseñador Gráfico">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 bg-surface/80 backdrop-blur-md border-b border-outline-variant">
+        <a href="/" class="font-headline-sm text-headline-sm font-bold text-primary flex items-center hover:opacity-80 transition-opacity">
+            <img alt="Juan Pérez"
+                class="w-8 h-8 rounded-full object-cover inline-block mr-2"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD19pcsb-ZaxlTcGngBDSyVvWb5XzAY6fBj8MnQVWOawnWToRxIHXLWGQKeS-PY59cR9_UKHZ5S-Ns0qSsss4k2xVevQXshiE3i1kucTWFvqIBRhxXCBr8EN7nXx1PkiRNYe0c_xtsYr_ezSOvWxa0bU9OOyuhAR0vBdpnOJ35Ma3Er396eYTUlRysXR76DkKdnFTc86CeczCzWEwApEdW4ZHOCGudmRW1UjSi0zfeQXjkh6feIXX05He-JP0g2sNmJlKUj1kRE6LY0" />
+            Juan Pérez
+        </a>
+        <div class="hidden md:flex items-center gap-10">
+            <a class="font-label-caps text-label-caps text-primary nav-link-active hover:opacity-80 transition-opacity"
+                href="#proyectos">Proyectos</a>
+            <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200"
+                href="/sobre-mi">Sobre mí</a>
+            <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200"
+                href="/contacto">Contacto</a>
+            <a class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-caps text-label-caps hover:opacity-90 transition-opacity"
+                href="#proyectos">Ver proyectos</a>
+        </div>
+        <button class="md:hidden text-primary">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </nav>
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative min-h-[90vh] flex items-center px-margin-mobile md:px-margin-desktop overflow-hidden">
+            <!-- Background Layer -->
+            <div class="absolute inset-0 z-0 opacity-10 grayscale pointer-events-none">
+                <div class="w-full h-full bg-cover bg-center"
+                    data-alt="A sophisticated and clean creative professional workspace featuring a high-end monitor, minimalist desk lamp, and design sketching tools. The aesthetic is monochromatic and ultra-modern with soft, natural morning light filtering through a large window, highlighting the texture of a premium wooden desk and matte black peripherals. This setting evokes a sense of technical precision and creative focus, aligned with a high-fidelity graphic design studio environment."
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBIO2i4MzUf0WqRvVwv1eZJ1O2ma_2N5dXL7MJjcptwRYB6uVwDUOpS3utVWYdNqdw3b9h6il2vj71LdG3Nk2yUHpkOKlXyiqAiQeCJ54sef_8iCVKUo3joX_s-qYdZxUkW4N8GS_37swMTjxA4HaBJsrueCrCI5gRl9usGwdMREoBs4B8T3THzbbw4xcgMhD1G9-wbDE0SWih5shK5WjhWb6yo58xRCLMZZ07KSv4804xktXU-BAYuRRHpTmMlDO_u1IJNN9iJwfn1')">
+                </div>
+            </div>
+            <div class="relative z-10 max-w-4xl">
+                <h1
+                    class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6 animate-fade-in">
+                    Juan Pérez — <br />Diseñador Gráfico
+                </h1>
+                <p class="font-body-lg text-body-lg text-on-secondary-container max-w-2xl mb-stack-lg leading-relaxed">
+                    Especializado en identidad visual, editorial y experiencias digitales mínimas con un enfoque en la
+                    claridad y la precisión técnica.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a class="inline-flex items-center justify-center px-8 py-4 bg-primary text-on-primary font-label-caps text-label-caps rounded transition-transform hover:scale-[1.02] active:scale-[0.98]"
+                        href="#proyectos">
+                        Ver proyectos
+                    </a>
+                    <a class="inline-flex items-center justify-center px-8 py-4 border border-primary text-primary font-label-caps text-label-caps rounded transition-colors hover:bg-primary hover:text-on-primary"
+                        href="/contacto">
+                        Hablemos
+                    </a>
+                </div>
+            </div>
+            <!-- Subtle Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-40">
+                <span class="material-symbols-outlined">expand_more</span>
+            </div>
+        </section>
+        <!-- Featured Projects Gallery -->
+        <section class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto"
+            id="proyectos">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-stack-lg gap-4">
+                <div>
+                    <span class="font-label-caps text-label-caps text-on-primary-container block mb-2">PORTFOLIO</span>
+                    <h2 class="font-headline-md text-headline-md text-primary">Proyectos Destacados</h2>
+                </div>
+                <div class="text-on-surface-variant font-body-md text-body-md">
+                    Selección de trabajos recientes 2023-2024
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                <!-- Project 1 -->
+                <a href="/detalle-proyecto" class="group cursor-pointer block">
+                    <div class="aspect-[4/3] overflow-hidden rounded-lg bg-surface-container mb-stack-sm relative">
+                        <img alt="Identidad Visual"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-uv1HoIZMRwMbd_6K66tpcRiB51z2cDWRCAGLBx7VfVOtj3aPlW9bfEY40KVKyk5-Qfx6fdMQ2cspVLv3DNZWw8HobO50eHr7KkUGib7TNvyiZ2BdzjJUb9dNhvNH_9AIOGWeCuAqznxmnp2zGBmHupjF7lEKikfWu2ivLDgX__3VLO9hQwVjBN6tGmctEOhRNmxTueEGiaEDkSoYXjNiwH61Znh-qd7oOiGxV3A9ILy0Bw23cKd1IU_KCDzWqYmWlz_I4ixUQzoG" />
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white text-4xl">arrow_outward</span>
+                        </div>
+                    </div>
+                    <span class="font-label-caps text-label-caps text-on-primary-container">IDENTIDAD VISUAL</span>
+                    <h3 class="font-headline-sm text-headline-sm text-primary mt-1">Marca Corporativa Nova</h3>
+                </a>
+                <!-- Project 2 -->
+                <a href="/detalle-proyecto" class="group cursor-pointer block">
+                    <div class="aspect-[4/3] overflow-hidden rounded-lg bg-surface-container mb-stack-sm relative">
+                        <img alt="Diseño Editorial"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQiz5SH8F0osJrayBlFd2WsOPtANZAXlVHMuP9W4-HRmMzZ9XoH6W3r60M3az2k2hFIP7iJsWKcrW2rfDgT5Wd3k-dNCPwMSpCCPcQVsJ9E1TdvDccH8TrZSV6rXr3zoCsN-Xt5dnDuOW0lWuPwMdq9DdDG-EaWpoURVJ4WBdkBl2cvmyBKq-a3lO26bHbm_nZeu2bWp3tjRcE4yWazy9gy6SW5pzC532mxTbaBKUEjpd9XNrOWL6zkVn9rYWLJ_UC1e_F40Hso-2a" />
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white text-4xl">arrow_outward</span>
+                        </div>
+                    </div>
+                    <span class="font-label-caps text-label-caps text-on-primary-container">DISEÑO EDITORIAL</span>
+                    <h3 class="font-headline-sm text-headline-sm text-primary mt-1">Revista Minimalismo Vivo</h3>
+                </a>
+                <!-- Project 3 -->
+                <a href="/detalle-proyecto" class="group cursor-pointer block">
+                    <div class="aspect-[4/3] overflow-hidden rounded-lg bg-surface-container mb-stack-sm relative">
+                        <img alt="Packaging"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX1hIvqUOQzu9771fw7l9dTbJJVa2tGx8n818ugE-XmFTpT3RfDRS2AnHrDBsLpT53rk8U34bT4SOkR1Xnuus_hHmtJlX9vILRPotxY4wpINEHvlKZ9ionn-yWIM1BfKnIW58W2kFtZjZ4K3FY0FqxHn3a_eWz53DwaSYzSJvsfUwO7D7Ff6S37CuhwZ97EA2RpJP2IflCA8YAYrGP4RdouW073ni9fDIymh5bZccqwv84csOZeonRWvZiOXRMrZYJzIQJ9hyjBBN3" />
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white text-4xl">arrow_outward</span>
+                        </div>
+                    </div>
+                    <span class="font-label-caps text-label-caps text-on-primary-container">PACKAGING</span>
+                    <h3 class="font-headline-sm text-headline-sm text-primary mt-1">Línea Cosmética Aura</h3>
+                </a>
+                <!-- Project 4 -->
+                <a href="/detalle-proyecto" class="group cursor-pointer block">
+                    <div class="aspect-[4/3] overflow-hidden rounded-lg bg-surface-container mb-stack-sm relative">
+                        <img alt="Diseño Web"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDODRtr11UBHgNJzMJ3Cveh2ug5RXJkMMTPotFyA5Amz3PcQlJg12irL69VB5GTdVgLa4CSKE0piFOKPdaaCu_N4oi-LrR3haiChme0_VtKnEtJR61-9vh9J0VPKHVyDwuUdTeg0rMK-_KgDF1kZyE6t-sHvrFG_nTOey758acF8rIIxKgEiuUnRk5kB0QTEcp_6jMEPgNcUWJhj5Mhh0P1s3ENGjn6awaXl-YK66Vjpbp36u8DSMilHGLCJe7wZ34oC1kXoOv2zVn8" />
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white text-4xl">arrow_outward</span>
+                        </div>
+                    </div>
+                    <span class="font-label-caps text-label-caps text-on-primary-container">DISEÑO WEB</span>
+                    <h3 class="font-headline-sm text-headline-sm text-primary mt-1">E-commerce de Lujo</h3>
+                </a>
+                <!-- Project 5 -->
+                <a href="/detalle-proyecto" class="group cursor-pointer block">
+                    <div class="aspect-[4/3] overflow-hidden rounded-lg bg-surface-container mb-stack-sm relative">
+                        <img alt="Cartelería"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCrPCCkOaZvypBhgFqISxgrm9f1R6_CMFuavHzwGL_icae94esFr-F5vNEgfTtFB5lv1WLD_649yNhZF_G2i-FOJN4pjYRvsjUweIkasXYFIBtrKQgcHUgw9v8s8OFl-jzeIzAUgREdKNPAcsSFDHgKDwK6g6bkwHyQNl_hA7vHPJDdPM5sj6pYDGYwJ85tW3zEi0BbFkcfNTRrXl7aLK09WBvWk8BV4XxA0S-HzUFZ7yFyroMm5G4rbFnq2l7MNWYYmLZWYnZfq8n" />
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white text-4xl">arrow_outward</span>
+                        </div>
+                    </div>
+                    <span class="font-label-caps text-label-caps text-on-primary-container">CARTELERÍA</span>
+                    <h3 class="font-headline-sm text-headline-sm text-primary mt-1">Festival de Cine Indie</h3>
+                </a>
+                <!-- Project 6 -->
+                <a href="/detalle-proyecto" class="group cursor-pointer block">
+                    <div class="aspect-[4/3] overflow-hidden rounded-lg bg-surface-container mb-stack-sm relative">
+                        <img alt="Arquitectura"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWmaJH2edvPdLs_vgm0C079qdfluysotabzX07J7ca1U7VZzZSJF66YoNdJiwN1iTtjPl7hB-deTo2A-dvtuyHNjTWryLhZWEMw8cbD5ABnDlTgfeyEX-D04E66ewFCraaD763hpyScpnNDIiJrpqFRDMSJEAxptrfTDYw8Nsaj3h2JvgdnQQMIHb1M_eI9YA3gEm4gn6e3ApmjJPhdd0NifL0LiBeCh-iy3r3wFuBgQBSlHkkor7Mfr25ZfhKZkNn7EoqNKSTy_Pr" />
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white text-4xl">arrow_outward</span>
+                        </div>
+                    </div>
+                    <span class="font-label-caps text-label-caps text-on-primary-container">ARQUITECTURA /
+                        ESPACIOS</span>
+                    <h3 class="font-headline-sm text-headline-sm text-primary mt-1">Intervención Urbana Sostenible</h3>
+                </a>
+            </div>
+        </section>
+        <!-- About Me Section -->
+        <section class="bg-surface py-section-gap px-margin-mobile md:px-margin-desktop overflow-hidden" id="sobre-mi">
+            <div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-section-gap items-center">
+                <div class="relative">
+                    <div
+                        class="aspect-square rounded-full overflow-hidden border-[16px] border-surface-container-high max-w-md mx-auto lg:mx-0">
+                        <img class="w-full h-full object-cover"
+                            data-alt="A professional, minimalist headshot portrait of a creative graphic designer in his late 20s. He has a thoughtful, confident expression and is wearing a simple black turtleneck. The background is a clean, neutral grey with soft studio lighting that creates subtle shadows. The overall image style is high-end editorial, emphasizing professional maturity and a clean-cut aesthetic appropriate for a top-tier design portfolio."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQiDjWapYedkFanOrsupOIYV8eEq2d4z3C6tUO8ItqPyRdAlutlbR5RYtZCefrSbKmF3ig7B4tjRTSEHL_opSckD1YF6By05w3jFhM9yVlx9cSngMAMx5YFokVIel3iW-XIHyCL8iH4pH1_CehZx5vNeo_lrP4L5ME1eeIp-xkJ4YpOL_El1So5lBXTRX_vrF5MM0XOV-Zta-jNyX02XY3aBqw4sLyLN84nSorqho2bwVbqSrnrUOaBjr0VrVKi5Vv-G6C2eVPf1wl" />
+                    </div>
+                    <!-- Decorative element -->
+                    <div
+                        class="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] border border-outline-variant rounded-full opacity-30">
+                    </div>
+                </div>
+                <div>
+                    <span class="font-label-caps text-label-caps text-on-primary-container block mb-4">SOBRE MÍ</span>
+                    <h2
+                        class="font-display-lg-mobile md:font-headline-md text-display-lg-mobile md:text-headline-md text-primary mb-6">
+                        Diseño que comunica <br />con silencio y estructura.
+                    </h2>
+                    <div
+                        class="space-y-6 font-body-lg text-body-lg text-on-surface-variant leading-relaxed mb-stack-lg">
+                        <p>
+                            Con más de 8 años de experiencia, he ayudado a marcas de diversos sectores a transformar su
+                            presencia visual mediante un diseño riguroso y conceptual. Mi metodología se basa en la
+                            reducción: eliminar lo innecesario para que el mensaje brille con fuerza.
+                        </p>
+                        <p>
+                            Creo firmemente que la excelencia gráfica reside en los detalles imperceptibles. Cada
+                            retícula, cada elección tipográfica y cada espacio en blanco tiene un propósito estratégico
+                            en mis proyectos.
+                        </p>
+                    </div>
+                    <a class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-on-primary font-label-caps text-label-caps rounded transition-transform hover:translate-x-2"
+                        href="/sobre-mi">
+                        Contáctame
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto" id="contacto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+                <div class="lg:col-span-5">
+                    <span class="font-label-caps text-label-caps text-on-primary-container block mb-4">CONTACTO</span>
+                    <h2 class="font-headline-md text-headline-md text-primary mb-6">¿Tienes un proyecto en mente?</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg max-w-md">
+                        Estoy disponible para colaboraciones freelance y proyectos por encargo. Hablemos sobre cómo
+                        elevar tu marca.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary">mail</span>
+                            <div>
+                                <p class="font-label-caps text-label-caps text-on-primary-container">EMAIL</p>
+                                <a class="font-body-md text-body-md text-primary font-semibold hover:underline"
+                                    href="mailto:hola@juanperez.design">hola@juanperez.design</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary">location_on</span>
+                            <div>
+                                <p class="font-label-caps text-label-caps text-on-primary-container">UBICACIÓN</p>
+                                <p class="font-body-md text-body-md text-primary font-semibold">Madrid, España —
+                                    Disponible Remoto</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="lg:col-span-7 bg-white p-margin-mobile md:p-margin-desktop rounded-lg border border-outline-variant">
+                    <form class="space-y-6"
+                        onsubmit="event.preventDefault(); alert('Mensaje enviado. Gracias por contactar.');">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="font-label-caps text-label-caps text-on-primary-container">NOMBRE</label>
+                                <input
+                                    class="w-full bg-surface-container-lowest border-outline focus:border-primary focus:ring-0 rounded p-4 font-body-md text-body-md outline-none transition-colors"
+                                    placeholder="Tu nombre" required="" type="text" />
+                            </div>
+                            <div class="space-y-2">
+                                <label class="font-label-caps text-label-caps text-on-primary-container">EMAIL</label>
+                                <input
+                                    class="w-full bg-surface-container-lowest border-outline focus:border-primary focus:ring-0 rounded p-4 font-body-md text-body-md outline-none transition-colors"
+                                    placeholder="email@ejemplo.com" required="" type="email" />
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-label-caps text-label-caps text-on-primary-container">MENSAJE</label>
+                            <textarea
+                                class="w-full bg-surface-container-lowest border-outline focus:border-primary focus:ring-0 rounded p-4 font-body-md text-body-md outline-none transition-colors"
+                                placeholder="Cuéntame sobre tu proyecto..." required="" rows="4"></textarea>
+                        </div>
+                        <button
+                            class="w-full md:w-auto px-12 py-4 bg-primary text-on-primary font-label-caps text-label-caps rounded hover:bg-primary/90 transition-opacity"
+                            type="submit">
+                            Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col md:flex-row justify-between items-center gap-stack-md border-t border-outline-variant bg-surface">
+        <div class="font-headline-sm text-headline-sm font-bold text-primary">Juan Pérez</div>
+        <div class="flex gap-8">
+            <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors"
+                href="#">Instagram</a>
+            <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors"
+                href="#">LinkedIn</a>
+            <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors"
+                href="#">Behance</a>
+        </div>
+        <div class="font-body-md text-body-md text-on-secondary-container text-center md:text-right">
+            © 2026 Juan Pérez – Diseñador Gráfico. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script>
+        // Smooth reveal on scroll interaction
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+
+        // Mobile Menu Logic (Simple toggle for demo)
+        const menuBtn = document.querySelector('nav button');
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                alert('El menú de navegación se expandiría aquí en una implementación completa.');
+            });
+        }
+    </script>
 </Layout>

@@ -1,0 +1,95 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Contacto | Juan Pérez – Diseñador Gráfico">
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 bg-surface/80 backdrop-blur-md border-b border-outline-variant">
+        <a href="/" class="flex items-center gap-stack-md hover:opacity-80 transition-opacity">
+            <div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant">
+                <img alt="Juan Pérez" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD19pcsb-ZaxlTcGngBDSyVvWb5XzAY6fBj8MnQVWOawnWToRxIHXLWGQKeS-PY59cR9_UKHZ5S-Ns0qSsss4k2xVevQXshiE3i1kucTWFvqIBRhxXCBr8EN7nXx1PkiRNYe0c_xtsYr_ezSOvWxa0bU9OOyuhAR0vBdpnOJ35Ma3Er396eYTUlRysXR76DkKdnFTc86CeczCzWEwApEdW4ZHOCGudmRW1UjSi0zfeQXjkh6feIXX05He-JP0g2sNmJlKUj1kRE6LY0"/>
+            </div>
+            <div class="font-headline-sm text-headline-sm font-bold text-primary">Juan Pérez</div>
+        </a>
+        <div class="hidden md:flex items-center gap-stack-lg">
+            <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="/#proyectos">Proyectos</a>
+            <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="/sobre-mi">Sobre mí</a>
+            <a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1 transition-colors duration-200" href="/contacto">Contacto</a>
+        </div>
+        <a href="/#proyectos" class="hidden md:block bg-primary-container text-white px-stack-lg py-2 rounded text-label-caps font-bold transition-all hover:opacity-90 active:scale-[0.98] text-center">
+            Ver proyectos
+        </a>
+        <button class="md:hidden text-primary">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </nav>
+    <main class="pt-20">
+        <!-- Hero/Header Section -->
+        <section class="px-margin-mobile md:px-margin-desktop py-stack-lg md:py-24 max-w-container-max mx-auto">
+            <div class="max-w-2xl">
+                <span class="font-label-caps text-label-caps text-secondary tracking-widest block mb-4 uppercase">Hablemos</span>
+                <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Contáctame</h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    ¿Tienes un proyecto en mente o simplemente quieres saludar? Estoy disponible para colaboraciones creativas y nuevos desafíos profesionales.
+                </p>
+            </div>
+        </section>
+        <!-- Form Section -->
+        <section class="px-margin-mobile md:px-margin-desktop pb-section-gap max-w-container-max mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                <!-- Contact Information & Visual -->
+                <div class="md:col-span-5 space-y-stack-lg">
+                    <div class="aspect-square relative overflow-hidden rounded-lg bg-surface-container">
+                        <img class="w-full h-full object-cover" data-alt="A professional high-end studio portrait of a graphic designer in a minimalist white workspace. The lighting is soft and directional, highlighting textures and creating a sophisticated, editorial mood. The environment is clean with architectural lines, reflecting a modern and quiet confidence. The color palette is neutral with soft greys and deep blues, perfectly aligned with a professional creative portfolio aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_gYF-RtyTQt3WsSYPRNTNY-OPegOgTEntCT9J6poa0Ni2LiIwUY8KFE_JWONDB5tgRyiDi68kU7g1jAoWFLCifsFa40033IhHpkpa9KXFLxr7tIUbvHgJQ-1xV0gFtqR7UD_-Yc5IIKk4kR9-KlQjzv0h97nNPPEXJ31clNHDaPPbtIXjv0fua9gqaji1Lt86Or1HV1k--cGjPAyttsarMdqG7iHiSt4G8455PL-fj7uRU6TfCADfQwVEoRN-0i4EgxicJazkL64z"/>
+                    </div>
+                    <div class="space-y-stack-md">
+                        <div>
+                            <p class="font-label-caps text-label-caps text-secondary mb-1">EMAIL</p>
+                            <p class="font-headline-sm text-headline-sm text-primary">hola@juanperez.design</p>
+                        </div>
+                        <div>
+                            <p class="font-label-caps text-label-caps text-secondary mb-1">UBICACIÓN</p>
+                            <p class="font-headline-sm text-headline-sm text-primary">Madrid, España</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Contact Form -->
+                <div class="md:col-span-7 bg-white p-8 md:p-12 border border-outline-variant rounded-lg">
+                    <form action="#" class="space-y-8" method="POST" onsubmit="event.preventDefault(); alert('Gracias por tu mensaje, Juan se pondrá en contacto pronto.');">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+                            <div class="space-y-2">
+                                <label class="font-label-caps text-label-caps text-on-surface-variant" for="nombre">Nombre</label>
+                                <input class="w-full bg-surface border-b border-outline-variant py-4 px-2 font-body-md text-body-md transition-all focus:bg-white" id="nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="font-label-caps text-label-caps text-on-surface-variant" for="email">Email</label>
+                                <input class="w-full bg-surface border-b border-outline-variant py-4 px-2 font-body-md text-body-md transition-all focus:bg-white" id="email" name="email" placeholder="correo@ejemplo.com" required="" type="email"/>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-label-caps text-label-caps text-on-surface-variant" for="mensaje">Mensaje</label>
+                            <textarea class="w-full bg-surface border-b border-outline-variant py-4 px-2 font-body-md text-body-md transition-all focus:bg-white resize-none" id="mensaje" name="mensaje" placeholder="Cuéntame sobre tu proyecto..." required="" rows="6"></textarea>
+                        </div>
+                        <div class="pt-4">
+                            <button class="bg-primary-container text-white px-12 py-4 rounded font-label-caps text-label-caps font-bold transition-all hover:opacity-90 active:scale-[0.98] w-full md:w-auto" type="submit">
+                                Enviar mensaje
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col md:flex-row justify-between items-center gap-stack-md border-t border-outline-variant bg-surface">
+        <div class="font-headline-sm text-headline-sm font-bold text-primary">Juan Pérez</div>
+        <div class="flex gap-stack-lg">
+            <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors" href="#">Instagram</a>
+            <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors" href="#">LinkedIn</a>
+            <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors" href="#">Behance</a>
+        </div>
+        <div class="font-body-md text-body-md text-on-surface-variant text-center md:text-right">
+            © 2026 Juan Pérez – Diseñador Gráfico. Todos los derechos reservados.
+        </div>
+    </footer>
+</Layout>

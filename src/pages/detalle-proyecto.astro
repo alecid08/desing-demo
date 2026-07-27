@@ -1,0 +1,101 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Diseño de Identidad Visual Minimalista | Juan Pérez">
+    <main class="min-h-screen flex flex-col">
+        <!-- TopNavBar -->
+        <nav class="w-full px-margin-mobile md:px-margin-desktop py-stack-md flex items-center justify-between border-b border-outline-variant bg-surface sticky top-0 z-50">
+            <a href="/" class="flex items-center gap-stack-sm hover:opacity-80 transition-opacity">
+                <div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+                    <img alt="Juan Pérez" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD19pcsb-ZaxlTcGngBDSyVvWb5XzAY6fBj8MnQVWOawnWToRxIHXLWGQKeS-PY59cR9_UKHZ5S-Ns0qSsss4k2xVevQXshiE3i1kucTWFvqIBRhxXCBr8EN7nXx1PkiRNYe0c_xtsYr_ezSOvWxa0bU9OOyuhAR0vBdpnOJ35Ma3Er396eYTUlRysXR76DkKdnFTc86CeczCzWEwApEdW4ZHOCGudmRW1UjSi0zfeQXjkh6feIXX05He-JP0g2sNmJlKUj1kRE6LY0"/>
+                </div>
+                <span class="font-headline-sm text-body-md font-bold text-primary">Juan Pérez</span>
+            </a>
+            <div class="flex items-center gap-6">
+                <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors" href="/#proyectos">Proyectos</a>
+                <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors" href="/sobre-mi">Sobre mí</a>
+                <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors" href="/contacto">Contacto</a>
+            </div>
+        </nav>
+        <!-- Spacer to push footer to bottom in this standalone demo -->
+        <section class="flex-grow flex items-center justify-center px-margin-desktop py-section-gap">
+            <div class="max-w-container-max w-full text-center">
+                <span class="font-label-caps text-label-caps text-secondary mb-stack-md block">PROJECT OVERVIEW</span>
+                <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-stack-lg leading-tight">
+                    Diseño de Identidad <br class="hidden md:block"/> Visual Minimalista
+                </h1>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                    <div class="aspect-video bg-surface-container overflow-hidden group">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-end architectural photography shot of a minimalist gallery space with clean white walls and subtle grey shadows. The lighting is soft and diffused, creating an atmosphere of professional maturity and restraint. In the center, a single black pedestal holds a sleek, modern brand book. The overall aesthetic is neutral, high-key, and emphasizes spatial breathing room for a premium graphic design portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWrSsL6ssOwIHD7v34ksNzBTaJ-r6vDda0mex-O4-JYBugn7EFEh2aFHm4_QZACh58v8T5C6ANX3NcIoxppvNVTgeEOT5yWHsKuoaB7RYZip0ejs1m1vbYt2BZUb_gvtLjtYEJTalBbsyGVLFKHURIRYlGkLJ7dNQT7fyIfKuleHFsRyb2puYXPTP01yOhvCBr5wjmXb4f7UmJOfs85pDD7Y3dE3Hhn2EAfStTb65fTZfrrPGSK6G2bHcOSwCu_SA3VMqJmW-23W6D"/>
+                    </div>
+                    <div class="aspect-video bg-surface-container overflow-hidden group">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up macro shot of premium textured white paper with a blind-embossed logo. The lighting is directional, highlighting the subtle depth and shadows of the tactile design elements. The composition follows a strict grid, reflecting precision and quiet confidence. This image represents the high-quality physical production standards of Juan Perez's graphic design projects in a professional studio setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkN9S_h55R-DufuwRG6nSmWoq_wOXIDbWlsu62Eq595QceJ8-lvUocWCFNaqHG8iXQpxTIsYlLsWD4U_nbqs35ICAeiZzZlryFHJAHYObPwB1YEERDkgBm2KbHHv8-Yq8qvmxLDfi1_J6JOKoYtt5Y_2JTDmYKE31oLjuHT-qYhJafFdGFlyZPRhGmtMkpnB89LxiCKJmR4pDCsLCfrY76EiUQJPf-qbMKZo-JVKo2RMzT69q3xMYlK-d9Tq99peuxEpMM7zT9fU36"/>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- FOOTER SECTION - Mapped from JSON & Instructions -->
+        <footer class="w-full px-margin-mobile md:px-margin-desktop py-stack-lg md:py-24 flex flex-col justify-between items-start border-t border-outline-variant dark:border-outline bg-surface reveal-footer">
+            <div class="max-w-container-max w-full mx-auto">
+                <!-- Large Typography Branding -->
+                <div class="mb-20 md:mb-32">
+                    <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary leading-none tracking-tighter">
+                        Juan Pérez
+                    </h2>
+                    <p class="font-headline-sm text-headline-sm text-on-surface-variant mt-4 max-w-2xl">
+                        Diseñador gráfico independiente enfocado en la creación de marcas con propósito y estética editorial.
+                    </p>
+                </div>
+                <!-- Footer Bottom Row -->
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-end w-full gap-stack-lg">
+                    <!-- Meta Info -->
+                    <div class="flex flex-col gap-stack-sm">
+                        <div class="flex flex-col md:flex-row gap-6 mb-stack-md">
+                            <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors duration-200" href="#">Instagram</a>
+                            <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors duration-200" href="#">LinkedIn</a>
+                            <a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors duration-200" href="#">Behance</a>
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            © 2024 Juan Pérez – Diseñador Gráfico. Todos los derechos reservados.
+                        </p>
+                    </div>
+                    <!-- CTA / Location -->
+                    <div class="flex flex-col items-start md:items-end">
+                        <span class="font-label-caps text-label-caps text-secondary mb-2">DISPONIBLE PARA PROYECTOS</span>
+                        <a class="font-headline-sm text-headline-sm text-primary border-b-2 border-primary pb-1 hover:opacity-80 transition-opacity" href="mailto:hola@juanperez.design">
+                            hola@juanperez.design
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Subtle micro-interaction for social links
+        document.querySelectorAll('a').forEach(link => {
+            link.addEventListener('mouseenter', () => {
+                link.style.transition = 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)';
+            });
+        });
+
+        // Intersection Observer for the footer reveal animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('reveal-footer');
+                }
+            });
+        }, observerOptions);
+
+        const footer = document.querySelector('footer');
+        if (footer) {
+            observer.observe(footer);
+        }
+    </script>
+</Layout>
